@@ -1,0 +1,215 @@
+@charset "UTF-8";
+.news-wrap {
+  margin-top: 80px;
+}
+.news-wrap__body__left__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.news-wrap__body {
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  margin: 0 auto;
+  gap: 30px;
+}
+.news-wrap__body__right__list__item__txt {
+  display:flex;
+}
+.news-wrap__body__right {
+  width: 70%;
+  font-family: Noto Sans JP, sans-serif;
+}
+.news-wrap__body__right__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.news-wrap__body__right__list__item {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.news-wrap__body__right__list__item__txt {
+  border-bottom: #9F9F9F solid 1px;
+  padding-bottom: 20px;
+}
+.news-wrap__body__right__list__item__date {
+  font-size: 16px;
+  width:20%;
+}
+.news-wrap__body__right__list__item__kinds {
+  font-size: 16px;
+  width:20%;
+  color:#0AB1D3;
+}
+.news-wrap__body__right__list__item__text {
+  width: 60%;
+  font-size: 18px;
+  font-weight: 700;
+}
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+}
+
+.category-list .dot {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #dcdcdc; /* デフォルトのグレー */
+  margin-right: 8px;
+}
+
+.category-list li.active .dot {
+  background-color: #1fbad6; /* アクティブの水色 */
+  /* 必要に応じて拡大やアニメーションも可能 */
+}
+.news-wrap__body {
+  font-family: Noto Sans JP, sans-serif;
+  align-items: flex-start;
+  display: flex;
+}
+.news-wrap__body__left {
+  width: 22%;
+  padding: 20px;
+}
+.pagination {
+  text-align: center;
+  margin-top: 40px;
+}
+.pagination ul {
+  display: inline-flex;
+  list-style: none;
+  padding: 0;
+  gap: 8px;
+   align-items: center;
+}
+.pagination li a,
+.pagination li span.dots {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.number a {
+  border: 1px solid #ddd;
+  color: #9F9F9F;
+}
+.pagination li span.dots {
+  border: 1px solid #ddd;
+}
+.pagination li a.active {
+  background-color: #25b7dd;
+  color: #fff;
+  border-color: #25b7dd;
+  align-items: center;
+}
+.pagination li a:hover:not(.active) {
+  background-color: #f0f0f0;
+}
+.pagination .prev .icon,
+.pagination .next .icon {
+  margin: 0 16px;
+  font-size: 20px;
+  background-color: #0AB1D3;
+  border-radius: 50%;
+  padding:0 10px;
+  color: #fff;
+}
+.prev 
+.next {
+  color:#0AB1D3;
+}
+.news-wrap__body__right__list__item__link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  background-color:#0AB1D3;
+  border-radius: 50%; 
+  padding: 10px 10px;
+}
+.news-wrap__body__right__list__item__link a {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+}
+.news-wrap__body__right__list__txt {
+  font-size: 18px;
+  margin: 20px 0;
+  line-height: 1.8;
+}
+.news-wrap__body__right__list__img {
+  width: 750px;
+  height: 500px;
+  background-color: #c1c1c1;
+  margin: 60px auto;
+}
+.__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.news-wrap {
+  margin-top: 80px;
+}
+.custom-hr {
+max-width: 1100px;
+margin: 0 auto 40px auto;
+}
+.news-wrap__body__info {
+  padding:80px 0;
+}
+.next {
+  color: #0AB1D3;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+}
+.prev {
+  color: #0AB1D3;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+}
+.news-wrap__pagination {
+  text-align: center;
+  margin-top: 40px;
+}
+.news-wrap__pagination ul {
+  display: inline-flex;
+  list-style: none;
+  padding: 0;
+  gap: 8px;
+  align-items: center;
+}
+.news-wrap__pagination ul {
+max-width: 1100px;
+margin: 0 auto;
+gap:850px
+}
+.news-wrap__pagination .prev .icon,
+.news-wrap__pagination .next .icon {
+  margin: 0 16px;
+  font-size: 20px;
+  background-color: #0AB1D3;
+  border-radius: 50%;
+  padding:0 10px;
+  color: #fff;
+}
