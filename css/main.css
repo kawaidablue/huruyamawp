@@ -30,7 +30,7 @@ li {
   font-size: 24px;
   font-weight: 600;
   letter-spacing: 0;
-   padding:20px 0 20px 50px;
+  padding: 20px 0 20px 50px;
 }
 .header-wrap__top__name h4 small {
   font-size: 16px;
@@ -62,7 +62,7 @@ li {
   content: "";
   width: 100%;
   height: 3px;
-  background: #0AB1D3;
+  background: #0ab1d3;
   bottom: 4px; /*アンダーラインが現れ始める位置（aタグの下辺からの高さ）*/
   opacity: 0;
   visibility: hidden;
@@ -79,7 +79,7 @@ footer {
   background-color: #000;
   color: #fff;
   margin-top: 160px;
-  padding:20px 0;
+  padding: 20px 0;
   text-align: center;
 }
 .title {
@@ -87,7 +87,7 @@ footer {
   width: 100%;
   text-align: left;
   margin: 0 auto;
-  font-size:40px;
+  font-size: 40px;
   font-weight: 500;
 }
 .subtitle {
@@ -95,8 +95,135 @@ footer {
   width: 100%;
   text-align: left;
   margin: 0 auto;
-  font-size:14px;
-  margin-bottom:80px;
-  color:#0AB1D3;
-  padding-top:10px;
+  font-size: 14px;
+  margin-bottom: 80px;
+  color: #0ab1d3;
+  padding-top: 10px;
+}
+@media screen and (max-width: 1300px) {
+  .title {
+    max-width: 1000px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 40px;
+    font-weight: 500;
+  }
+  .subtitle {
+    max-width: 1000px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 14px;
+    margin-bottom: 80px;
+    color: #0ab1d3;
+    padding-top: 10px;
+  }
+}
+@media screen and (max-width: 1000px) {
+  .header-wrap__top__name h4 {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0;
+    padding: 20px 0 20px 20px;
+  }
+  .header-wrap__top__name h4 small {
+    font-size: 14px;
+    font-weight: 300;
+  }
+  .header-wrap__nav__list {
+    padding: 30px 30px 30px 30px;
+  }
+  .header-wrap__nav__list a {
+    color: #000;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  .title {
+    max-width: 800px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 40px;
+    font-weight: 500;
+  }
+  .subtitle {
+    max-width: 800px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #0ab1d3;
+    padding-top: 10px;
+  }
+}
+@media screen and (max-width: 800px) {
+  .title {
+    max-width: 600px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 40px;
+    font-weight: 500;
+  }
+  .subtitle {
+    max-width: 600px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #0ab1d3;
+    padding-top: 10px;
+  }
+  .header-wrap__nav__list {
+    display: flex;
+    width: 60%;
+    justify-content: space-between;
+    padding: 20px 20px 20px 20px;
+  }
+  .header-wrap__nav__list__item a {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+}
+@media screen and (max-width: 430px) {
+    .title {
+    max-width: 300px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 28px;
+    font-weight: 500;
+  }
+  .subtitle {
+    max-width: 300px;
+    width: 100%;
+    text-align: left;
+    margin: 0 auto;
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #0ab1d3;
+    padding-top: 10px;
+  }
+  .header-wrap__top__name h4 {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0;
+    padding: 20px 0 20px 20px;
+  }
+  .header-wrap__top__name h4 small {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .header-wrap__nav__list {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 20px 20px 20px 20px;
+  }
 }
